@@ -1,0 +1,13 @@
+{
+  "name": "aesthetic-clinic-hub-e2e",
+  "private": true,
+  "description": "Browser end-to-end tests (test tooling only — never part of the app bundle). See e2e/README.md.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 \"*.test.js\""
+  },
+  "devDependencies": {
+    "axe-core": "4.13.0",
+    "puppeteer-core": "25.12.0"
+  }
+}

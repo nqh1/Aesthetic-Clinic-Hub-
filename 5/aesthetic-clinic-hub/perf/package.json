@@ -1,9 +1,0 @@
-{
-  "name": "aesthetic-clinic-hub-perf",
-  "private": true,
-  "type": "module",
-  "description": "Performance checks for GP1 PER-1..PER-4 (see docs/production-readiness.md). Not part of the app.",
-  "devDependencies": {
-    "puppeteer-core": "^24.0.0"
-  }
-}
